@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+.env
+.env.*
+cache/
+data/
+cleaned_customer_support.csv
+evaluation_predictions.csv
+*_backup.py
+*.bak
+*.tmp
